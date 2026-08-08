@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PRIME GROWTH MEDIA - Premium digital marketing agency for brands, e-commerce and Shopify businesses.">
+<title>PRIME GROWTH MEDIA | Premium Digital Growth Agency</title>
+<style>
+:root{
+  --bg:#050914;--bg2:#091322;--card:rgba(14,25,42,.72);
+  --gold:#d8b35a;--gold2:#f0d58a;--text:#f7f8fb;--muted:#9aa8bb;
+  --line:rgba(216,179,90,.18);--whiteLine:rgba(255,255,255,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:
+radial-gradient(circle at 80% 8%,rgba(216,179,90,.10),transparent 24%),
+radial-gradient(circle at 10% 35%,rgba(43,91,150,.12),transparent 28%);z-index:-1}
+a{text-decoration:none;color:inherit}
+.container{width:min(1180px,90%);margin:auto}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(5,9,20,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--whiteLine)}
+.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:900;letter-spacing:1.4px;font-size:18px}.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:28px;font-size:14px;color:#d8deea}.nav-links a:hover{color:var(--gold)}
+.nav-cta{padding:10px 17px;border:1px solid var(--line);border-radius:9px;color:var(--gold2)}
+.hero{min-height:100vh;padding:150px 0 90px;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:rgba(216,179,90,.05);padding:8px 13px;border-radius:999px;color:var(--gold2);font-size:12px;letter-spacing:1.2px;font-weight:700}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold)}
+h1{font-size:clamp(46px,6vw,82px);line-height:1.02;letter-spacing:-2.8px;margin:22px 0}
+h1 span{color:var(--gold)}
+.hero p{max-width:650px;color:var(--muted);font-size:18px;margin-bottom:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:10px;font-weight:800;font-size:14px;transition:.25s;margin-right:10px}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#07101b;box-shadow:0 10px 35px rgba(216,179,90,.16)}
+.btn-outline{border:1px solid #34445a;color:#fff}.btn:hover{transform:translateY(-2px)}
+.hero-note{display:flex;gap:24px;margin-top:28px;color:#8e9bad;font-size:12px}.hero-note b{color:#fff}
+.dashboard{position:relative;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(18,31,51,.88),rgba(7,14,25,.82));padding:18px;box-shadow:0 30px 90px rgba(0,0,0,.38);transform:perspective(1100px) rotateY(-5deg)}
+.dash-top{display:flex;justify-content:space-between;color:#8e9bad;font-size:11px;margin-bottom:14px}.live{color:#72d69a}
+.dash-screen{background:#07101c;border:1px solid var(--whiteLine);border-radius:16px;padding:20px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kpi{padding:14px;border-radius:12px;background:#0c1929;border:1px solid var(--whiteLine)}.kpi small{color:#78879b}.kpi strong{display:block;font-size:23px;color:var(--gold2)}
+.chart{height:190px;margin-top:14px;border-radius:12px;background:linear-gradient(180deg,rgba(216,179,90,.08),transparent);position:relative;overflow:hidden}
+.chart svg{width:100%;height:100%}.mini-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.mini{height:64px;background:#0c1929;border:1px solid var(--whiteLine);border-radius:10px;padding:12px}.mini span{color:#728096;font-size:10px}.mini b{display:block;color:#fff}
+section{padding:105px 0}.eyebrow{text-align:center;color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:2px}.title{text-align:center;font-size:44px;line-height:1.1;margin:12px 0}.subtitle{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 48px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--whiteLine);border-radius:18px;padding:27px;transition:.3s}.card:hover{transform:translateY(-7px);border-color:var(--line);box-shadow:0 20px 50px rgba(0,0,0,.2)}.icon{font-size:28px}.card h3{margin:14px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px}
+.growth{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}.growth h2{font-size:48px;line-height:1.08;margin:12px 0 18px}.growth p{color:var(--muted)}.points{margin-top:26px;display:grid;gap:13px}.point{display:flex;gap:12px;align-items:flex-start}.check{color:var(--gold2);font-weight:900}.point b{display:block}.point span{color:var(--muted);font-size:13px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:23px;border:1px solid var(--whiteLine);border-radius:16px;background:#091422}.num{font-size:12px;color:var(--gold2);font-weight:900}.step h3{margin:8px 0}.step p{font-size:13px;color:var(--muted)}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price{padding:30px;border:1px solid var(--whiteLine);border-radius:20px;background:#0a1524}.price.featured{border-color:var(--gold);box-shadow:0 20px 60px rgba(216,179,90,.09)}.price h3{font-size:21px}.price .tag{font-size:11px;color:var(--gold2);margin:6px 0 20px}.price ul{list-style:none;display:grid;gap:11px;margin:22px 0;color:#c0cad8;font-size:13px}.price li:before{content:"✓";color:var(--gold2);margin-right:9px}
+.cta{border:1px solid var(--line);border-radius:24px;padding:60px 30px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(216,179,90,.12),transparent 45%),#0a1524}.cta h2{font-size:48px;line-height:1.1;margin:10px 0 15px}.cta p{color:var(--muted);max-width:600px;margin:0 auto 28px}
+footer{padding:30px 0;border-top:1px solid var(--whiteLine);color:#758397;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px}.whatsapp{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;color:white;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:60;box-shadow:0 12px 30px rgba(37,211,102,.22);border:3px solid rgba(255,255,255,.14)}
+@media(max-width:900px){
+ .hero,.growth{grid-template-columns:1fr}.dashboard{transform:none}.services,.pricing{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}.nav-links{display:none}
+}
+@media(max-width:600px){
+ section{padding:75px 0}.hero{padding-top:125px}.title,.cta h2,.growth h2{font-size:34px}h1{font-size:48px}.services,.pricing,.process{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}.hero-note{flex-direction:column;gap:8px}.footer-row{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+ <div class="container nav-inner">
+  <a class="logo" href="#home">PRIME <span>GROWTH</span> MEDIA</a>
+  <nav class="nav-links">
+   <a href="#services">Services</a><a href="#process">Process</a><a href="#pricing">Packages</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="https://wa.me/923478135863?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20know%20more%20about%20your%20services." target="_blank">Let's Talk</a>
+ </div>
+</header>
+
+<main id="home">
+<section class="hero container">
+ <div>
+  <div class="badge"><i></i> PREMIUM DIGITAL GROWTH AGENCY</div>
+  <h1>Turn Attention Into <span>Growth.</span></h1>
+  <p>We build performance-driven digital marketing systems that help brands attract the right audience, generate qualified leads and scale sales.</p>
+  <a class="btn btn-gold" href="https://wa.me/923478135863?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20grow%20my%20business." target="_blank">Start Your Growth</a>
+  <a class="btn btn-outline" href="#services">Explore Services</a>
+  <div class="hero-note"><span>✓ <b>Strategy-first</b></span><span>✓ <b>Data-driven</b></span><span>✓ <b>Conversion-focused</b></span></div>
+ </div>
+ <div class="dashboard">
+  <div class="dash-top"><span>CAMPAIGN PERFORMANCE</span><span class="live">● LIVE</span></div>
+  <div class="dash-screen">
+   <div class="kpis"><div class="kpi"><small>Revenue</small><strong>+184%</strong></div><div class="kpi"><small>Leads</small><strong>+126%</strong></div><div class="kpi"><small>ROAS</small><strong>4.8x</strong></div></div>
+   <div class="chart">
+    <svg viewBox="0 0 600 190" preserveAspectRatio="none">
+     <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8b35a" stop-opacity=".38"/><stop offset="1" stop-color="#d8b35a" stop-opacity="0"/></linearGradient></defs>
+     <path d="M0 170 L60 150 L110 157 L165 120 L220 130 L280 85 L330 105 L390 65 L440 78 L500 40 L600 18 L600 190 L0 190Z" fill="url(#g)"/>
+     <polyline points="0,170 60,150 110,157 165,120 220,130 280,85 330,105 390,65 440,78 500,40 600,18" fill="none" stroke="#e5c56f" stroke-width="4"/>
+    </svg>
+   </div>
+   <div class="mini-row"><div class="mini"><span>CONVERSION RATE</span><b>8.42% ↑</b></div><div class="mini"><span>COST / LEAD</span><b>$12.40 ↓</b></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="container">
+  <div class="eyebrow">WHAT WE DO</div><h2 class="title">Built For Digital Growth</h2><p class="subtitle">A complete marketing toolkit designed to move your business from visibility to measurable results.</p>
+  <div class="services">
+   <article class="card"><div class="icon">📈</div><h3>Meta Ads</h3><p>High-performance Facebook and Instagram campaigns focused on leads, purchases and scalable growth.</p></article>
+   <article class="card"><div class="icon">🔎</div><h3>Google Ads</h3><p>Capture high-intent customers with Search, Display, Shopping and Performance Max campaigns.</p></article>
+   <article class="card"><div class="icon">🎯</div><h3>Lead Generation</h3><p>Turn targeted traffic into qualified prospects with conversion-focused funnels and offers.</p></article>
+   <article class="card"><div class="icon">📱</div><h3>Social Media</h3><p>Build a consistent brand presence with strategic content, reels and social media management.</p></article>
+   <article class="card"><div class="icon">🛒</div><h3>Shopify Growth</h3><p>Drive e-commerce sales with product marketing, paid ads and conversion optimization.</p></article>
+   <article class="card"><div class="icon">🎨</div><h3>Creative & Content</h3><p>Premium ad creatives, graphics and short-form videos designed to stop the scroll.</p></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container growth">
+  <div><div class="eyebrow" style="text-align:left">WHY PRIME GROWTH MEDIA</div><h2>Marketing that thinks beyond clicks.</h2><p>We don't just launch campaigns. We connect strategy, creative, targeting and data to create a system that can grow with your business.</p>
+   <div class="points">
+    <div class="point"><div class="check">✓</div><div><b>Clear Strategy</b><span>Every campaign starts with a specific business objective.</span></div></div>
+    <div class="point"><div class="check">✓</div><div><b>Smart Targeting</b><span>Reach audiences with real intent instead of wasting budget.</span></div></div>
+    <div class="point"><div class="check">✓</div><div><b>Continuous Optimization</b><span>Test, analyze and improve performance consistently.</span></div></div>
+   </div>
+  </div>
+  <div class="card" style="padding:35px">
+   <div class="eyebrow" style="text-align:left">GROWTH SYSTEM</div><h3 style="font-size:30px;margin:10px 0 20px">From first impression to loyal customer.</h3>
+   <p style="color:var(--muted)">Audience Research → Creative → Paid Traffic → Landing Page → Conversion Tracking → Optimization → Scale</p>
+   <div style="margin-top:25px;padding:20px;border-radius:14px;background:#07101c;border:1px solid var(--whiteLine)"><b style="color:var(--gold2)">Performance mindset</b><p style="margin-top:7px;font-size:13px">Measure what matters: leads, purchases, cost per result and return on ad spend.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <div class="container">
+  <div class="eyebrow">OUR PROCESS</div><h2 class="title">Simple. Strategic. Scalable.</h2><p class="subtitle">A streamlined process designed to turn your goals into measurable marketing action.</p>
+  <div class="process">
+   <div class="step"><div class="num">01</div><h3>Discover</h3><p>Understand your business, offer, audience and competition.</p></div>
+   <div class="step"><div class="num">02</div><h3>Build</h3><p>Create the strategy, campaigns, creatives and funnel.</p></div>
+   <div class="step"><div class="num">03</div><h3>Launch</h3><p>Launch targeted campaigns with proper tracking and testing.</p></div>
+   <div class="step"><div class="num">04</div><h3>Scale</h3><p>Optimize winning campaigns and scale what delivers results.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="container">
+  <div class="eyebrow">PACKAGES</div><h2 class="title">Choose Your Growth Level</h2><p class="subtitle">Flexible packages for businesses at different stages of growth.</p>
+  <div class="pricing">
+   <div class="price"><h3>Starter</h3><div class="tag">FOR NEW BUSINESSES</div><ul><li>Social Media Strategy</li><li>Content Planning</li><li>Basic Meta Ads Setup</li><li>Monthly Performance Review</li></ul><a class="btn btn-outline" href="https://wa.me/923478135863" target="_blank">Get Started</a></div>
+   <div class="price featured"><h3>Growth</h3><div class="tag">MOST POPULAR</div><ul><li>Meta Ads Management</li><li>Google Ads Strategy</li><li>Creative Direction</li><li>Lead Generation</li><li>Conversion Tracking</li><li>Monthly Optimization</li></ul><a class="btn btn-gold" href="https://wa.me/923478135863" target="_blank">Choose Growth</a></div>
+   <div class="price"><h3>Scale</h3><div class="tag">FOR E-COMMERCE & BRANDS</div><ul><li>Full-Funnel Strategy</li><li>Meta + Google Ads</li><li>Shopify Growth</li><li>Advanced Tracking</li><li>Creative Testing</li><li>Performance Reporting</li></ul><a class="btn btn-outline" href="https://wa.me/923478135863" target="_blank">Talk to Us</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="cta"><div class="eyebrow">READY TO GROW?</div><h2>Let's build your next growth story.</h2><p>Tell us about your business and we'll discuss a marketing strategy built around your goals.</p><a class="btn btn-gold" href="https://wa.me/923478135863?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20discuss%20a%20marketing%20strategy%20for%20my%20business." target="_blank">Chat on WhatsApp</a></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-row"><span>© 2026 PRIME GROWTH MEDIA. All Rights Reserved.</span><span>WhatsApp: 0347 8135863</span></div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/923478135863?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20know%20more%20about%20your%20services." target="_blank" aria-label="WhatsApp">☏</a>
+</body>
+</html>
